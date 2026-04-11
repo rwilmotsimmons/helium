@@ -1,4 +1,4 @@
-table HM12 redshift 3.0 factor 3.91e4
+table HM12 redshift 3.0
 abundances PRIMordial
 constant temperature 20000 linear
 no molecules
